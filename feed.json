@@ -7,6 +7,22 @@
 	"items": [
 		
 			{
+				"id": "http://tonyandrewmeyer.micro.blog/2026/07/09/despite-the-counterfactual-section-of.html",
+				
+				"content_html": "<p>Despite the counterfactual section of this <a href=\"https://nooneshappy.com/article/the-demoralization-of-the-white-collar-worker/\">The Demoralization of The White-Collar Worker</a> article, I feel much is also true here in NZ, and we are at risk of heading the same way with others, like retirement. It&rsquo;s enormously frustrating that so many people feel we can increment our way of of this, rather than properly fix it.</p>\n",
+				"content_text": "Despite the counterfactual section of this [The Demoralization of The White-Collar Worker](https://nooneshappy.com/article/the-demoralization-of-the-white-collar-worker/) article, I feel much is also true here in NZ, and we are at risk of heading the same way with others, like retirement. It's enormously frustrating that so many people feel we can increment our way of of this, rather than properly fix it.\n",
+				"date_published": "2026-07-09T12:14:57+13:00",
+				"url": "https://tonyandrewmeyer.blog/2026/07/09/despite-the-counterfactual-section-of.html"
+			},
+			{
+				"id": "http://tonyandrewmeyer.micro.blog/2026/06/16/is-it-any-wonder-that.html",
+				
+				"content_html": "<blockquote>\n<p>Is it any wonder that software has always been such a fiercely collectivist endeavor, exquisitely sensitive to relationship dynamics and manners and questions of fairness and emotional valence? It’s exactly what you’d expect when part of your brain lives in other people’s brains, and your collective interdependence is sky high.</p>\n</blockquote>\n<p>This <a href=\"https://charity.wtf/2026/06/15/ai-demands-more-engineering-discipline-not-less-xpost/\">follow-up post about AI</a> is worth reading in general, but the above quote is just delightful.</p>\n",
+				"content_text": "> Is it any wonder that software has always been such a fiercely collectivist endeavor, exquisitely sensitive to relationship dynamics and manners and questions of fairness and emotional valence? It’s exactly what you’d expect when part of your brain lives in other people’s brains, and your collective interdependence is sky high.\n\nThis [follow-up post about AI](https://charity.wtf/2026/06/15/ai-demands-more-engineering-discipline-not-less-xpost/) is worth reading in general, but the above quote is just delightful.\n",
+				"date_published": "2026-06-16T12:03:30+13:00",
+				"url": "https://tonyandrewmeyer.blog/2026/06/16/is-it-any-wonder-that.html"
+			},
+			{
 				"id": "http://tonyandrewmeyer.micro.blog/2026/06/10/microservice-architectures-arent-there-for.html",
 				
 				"content_html": "<blockquote>\n<p><a href=\"https://surfingcomplexity.blog/2026/06/06/the-demon-of-the-gaps/\">Microservice architectures aren’t there for scaling the software itself, they’re there for scaling the software organization.</a></p>\n</blockquote>\n<p>A good take that you don&rsquo;t see often enough. Still not a fan in general, at least the way it&rsquo;s often done :).</p>\n",
