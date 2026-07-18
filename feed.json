@@ -7,6 +7,46 @@
 	"items": [
 		
 			{
+				"id": "http://tonyandrewmeyer.micro.blog/2026/07/18/sometimes-i-want-the-burger.html",
+				
+				"content_html": "<blockquote>\n<p><a href=\"https://matduggan.com/art-doesnt-scale/\">Sometimes I want the $22 burger. Sometimes I want the McDonald&rsquo;s cheeseburger, no pickles. Both are fine. Both have their place. But here&rsquo;s the thing the boomers keep missing: I get to pick.</a></p>\n</blockquote>\n<p>I hope we do end up with art we can informatively choose between. I wonder how much software is actually art.</p>\n",
+				"content_text": "> [Sometimes I want the $22 burger. Sometimes I want the McDonald's cheeseburger, no pickles. Both are fine. Both have their place. But here's the thing the boomers keep missing: I get to pick.](https://matduggan.com/art-doesnt-scale/)\n\nI hope we do end up with art we can informatively choose between. I wonder how much software is actually art.\n",
+				"date_published": "2026-07-18T20:47:24+13:00",
+				"url": "https://tonyandrewmeyer.blog/2026/07/18/sometimes-i-want-the-burger.html"
+			},
+			{
+				"id": "http://tonyandrewmeyer.micro.blog/2026/07/09/an-interesting-set-of-questions.html",
+				
+				"content_html": "<p>An interesting <a href=\"https://louisedeason.substack.com/p/nine-questions-i-now-ask-in-interviews\">set of questions for candidates to ask interviews</a>. I&rsquo;d be happy to get any of these, although I wouldn&rsquo;t be able to answer all of them (as an interviewer and not the hiring lead). It&rsquo;s always informative hearing what someone asks (or when they have nothing to ask). I think my least favourite is when someone has researched me and uses that, although I certainly researched my interviewers when I was applying, too.</p>\n",
+				"content_text": "An interesting [set of questions for candidates to ask interviews](https://louisedeason.substack.com/p/nine-questions-i-now-ask-in-interviews). I'd be happy to get any of these, although I wouldn't be able to answer all of them (as an interviewer and not the hiring lead). It's always informative hearing what someone asks (or when they have nothing to ask). I think my least favourite is when someone has researched me and uses that, although I certainly researched my interviewers when I was applying, too.\n",
+				"date_published": "2026-07-09T14:16:19+13:00",
+				"url": "https://tonyandrewmeyer.blog/2026/07/09/an-interesting-set-of-questions.html"
+			},
+			{
+				"id": "http://tonyandrewmeyer.micro.blog/2026/07/09/the-practical-fixes-that-keep.html",
+				
+				"content_html": "<blockquote>\n<p><a href=\"https://nesbitt.io/2026/06/18/open-source-vs-the-invisible-hand.html\">The practical fixes that keep being proposed treat [open-source] as a market anyway and bolt the missing pieces on, which is where bug bounties, sponsorship marketplaces, dependents-weighted funding formulas, criticality scores, and tokenised reward schemes all come from. Every one of them is an attempt to reconstruct a price for something that has never had one, and to do that they need a number to stand in for value.</a></p>\n</blockquote>\n<p>Open-source is odd from an economics perspective. When hobbies intersect with the wider world - there are other examples like this in the volunteer space, but none so big, I guess.</p>\n",
+				"content_text": "> [The practical fixes that keep being proposed treat \\[open-source\\] as a market anyway and bolt the missing pieces on, which is where bug bounties, sponsorship marketplaces, dependents-weighted funding formulas, criticality scores, and tokenised reward schemes all come from. Every one of them is an attempt to reconstruct a price for something that has never had one, and to do that they need a number to stand in for value.](https://nesbitt.io/2026/06/18/open-source-vs-the-invisible-hand.html)\n\nOpen-source is odd from an economics perspective. When hobbies intersect with the wider world - there are other examples like this in the volunteer space, but none so big, I guess.\n",
+				"date_published": "2026-07-09T13:54:03+13:00",
+				"url": "https://tonyandrewmeyer.blog/2026/07/09/the-practical-fixes-that-keep.html"
+			},
+			{
+				"id": "http://tonyandrewmeyer.micro.blog/2026/07/09/software-has-always-depended-on.html",
+				
+				"content_html": "<blockquote>\n<p><a href=\"https://lucumr.pocoo.org/2026/6/23/the-coming-loop/\">Software has always depended on tools. I remember the time when I had to pay for compilers. These new tools are a flashback to times where creating software came with real costs. But now it’s no longer a one-time payment, it’s a constant dependency. Not just a dependency on a filled wallet, but also a cognitive dependency.</a></p>\n</blockquote>\n<p>Interesting thoughts on loops (AI).</p>\n",
+				"content_text": "> [Software has always depended on tools. I remember the time when I had to pay for compilers. These new tools are a flashback to times where creating software came with real costs. But now it’s no longer a one-time payment, it’s a constant dependency. Not just a dependency on a filled wallet, but also a cognitive dependency.](https://lucumr.pocoo.org/2026/6/23/the-coming-loop/)\n\nInteresting thoughts on loops (AI).\n",
+				"date_published": "2026-07-09T12:34:52+13:00",
+				"url": "https://tonyandrewmeyer.blog/2026/07/09/software-has-always-depended-on.html"
+			},
+			{
+				"id": "http://tonyandrewmeyer.micro.blog/2026/07/09/observability-is-what-we-call.html",
+				
+				"content_html": "<blockquote>\n<p><a href=\"https://matduggan.com/clickhouse-is-winning-the-observability-wars/\">&ldquo;observability&rdquo; is what we call it now that &ldquo;monitoring&rdquo; doesn&rsquo;t sound expensive enough</a></p>\n</blockquote>\n<p>Pithy, but an interesting piece arguing for Clickhouse.</p>\n",
+				"content_text": "> [\"observability\" is what we call it now that \"monitoring\" doesn't sound expensive enough](https://matduggan.com/clickhouse-is-winning-the-observability-wars/)\n\nPithy, but an interesting piece arguing for Clickhouse.\n",
+				"date_published": "2026-07-09T12:25:51+13:00",
+				"url": "https://tonyandrewmeyer.blog/2026/07/09/observability-is-what-we-call.html"
+			},
+			{
 				"id": "http://tonyandrewmeyer.micro.blog/2026/07/09/despite-the-counterfactual-section-of.html",
 				
 				"content_html": "<p>Despite the counterfactual section of this <a href=\"https://nooneshappy.com/article/the-demoralization-of-the-white-collar-worker/\">The Demoralization of The White-Collar Worker</a> article, I feel much is also true here in NZ, and we are at risk of heading the same way with others, like retirement. It&rsquo;s enormously frustrating that so many people feel we can increment our way of of this, rather than properly fix it.</p>\n",
@@ -1681,7 +1721,7 @@
 			{
 				"id": "http://tonyandrewmeyer.micro.blog/2024/10/05/i-keep-seeing.html",
 				
-				"content_html": "<p>I keep seeing <a href=\"https://explore.tidelift.com/2024-survey\">this image</a> alongside people saying that maintainer numbers in Europe are growing. But the numbers are: 113-&gt;119-&gt;165 for Europe, and 77-&gt;34-&gt;28 for Asia, with a 22 person increase overall. So the more interesting question is where everyone in Asia is going, at least until it&rsquo;s clear if 2024 is an outlier for Europe.</p>\n<p>(North America is 113-&gt;98-&gt;131).</p>\n<!-- raw HTML omitted -->\n",
+				"content_html": "<p>I keep seeing <a href=\"https://explore.tidelift.com/2024-survey\">this image</a> alongside people saying that maintainer numbers in Europe are growing. But the numbers are: 113-&gt;119-&gt;165 for Europe, and 77-&gt;34-&gt;28 for Asia, with a 22 person increase overall. So the more interesting question is where everyone in Asia is going, at least until it&rsquo;s clear if 2024 is an outlier for Europe.</p>\n<p>(North America is 113-&gt;98-&gt;131).</p>\n<img src=\"https://cdn.uploads.micro.blog/432/2024/image.png\" width=\"600\" height=\"460\" alt=\"\">\n",
 				"content_text": "I keep seeing [this image](https://explore.tidelift.com/2024-survey) alongside people saying that maintainer numbers in Europe are growing. But the numbers are: 113->119->165 for Europe, and 77->34->28 for Asia, with a 22 person increase overall. So the more interesting question is where everyone in Asia is going, at least until it's clear if 2024 is an outlier for Europe.\n\n(North America is 113->98->131).\n\n<img src=\"https://cdn.uploads.micro.blog/432/2024/image.png\" width=\"600\" height=\"460\" alt=\"\">\n",
 				"date_published": "2024-10-05T11:36:28+13:00",
 				"url": "https://tonyandrewmeyer.blog/2024/10/05/i-keep-seeing.html"
@@ -3257,7 +3297,7 @@
 			{
 				"id": "http://tonyandrewmeyer.micro.blog/2023/05/19/work-chronicles.html",
 				
-				"content_html": "<p><a href=\"https://open.substack.com/pub/workchronicles/p/comic-cherry-picking\">Work Chronicles</a></p>\n<!-- raw HTML omitted -->\n",
+				"content_html": "<p><a href=\"https://open.substack.com/pub/workchronicles/p/comic-cherry-picking\">Work Chronicles</a></p>\n<img src=\"https://cdn.uploads.micro.blog/432/2023/7b273c9eec.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
 				"content_text": "[Work Chronicles](https://open.substack.com/pub/workchronicles/p/comic-cherry-picking)\n\n<img src=\"https://cdn.uploads.micro.blog/432/2023/7b273c9eec.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
 				"date_published": "2023-05-19T14:25:23+13:00",
 				"url": "https://tonyandrewmeyer.blog/2023/05/19/work-chronicles.html"
