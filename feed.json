@@ -7,6 +7,14 @@
 	"items": [
 		
 			{
+				"id": "http://tonyandrewmeyer.micro.blog/2026/07/25/there-are-serious-questions-about.html",
+				
+				"content_html": "<blockquote>\n<p><a href=\"https://lucumr.pocoo.org/2026/7/24/codeberg-divides/\">There are serious questions about copyright, labor, energy use, slop, and maintainers drowning in generated contributions. But these tools are also becoming part of how software is made. The Open Source world needs to figure out how to engage with that future, not just divide into camps.</a></p>\n</blockquote>\n<p>The open source world has never been great at this, unfortunately.</p>\n",
+				"content_text": "> [There are serious questions about copyright, labor, energy use, slop, and maintainers drowning in generated contributions. But these tools are also becoming part of how software is made. The Open Source world needs to figure out how to engage with that future, not just divide into camps.](https://lucumr.pocoo.org/2026/7/24/codeberg-divides/)\n\nThe open source world has never been great at this, unfortunately.\n",
+				"date_published": "2026-07-25T11:41:41+13:00",
+				"url": "https://tonyandrewmeyer.blog/2026/07/25/there-are-serious-questions-about.html"
+			},
+			{
 				"id": "http://tonyandrewmeyer.micro.blog/2026/07/22/small-prs-were-the-right.html",
 				
 				"content_html": "<blockquote>\n<p><a href=\"https://rootly.com/blog/why-we-got-rid-of-our-small-pr-rule\">Small PRs were the right answer for a team of humans writing code by hand. They’re the wrong answer for a team orchestrating AI agents that ship complete features. The discipline didn’t disappear. It moved downstream, to flags, scoped rollouts, and systems that make it safe to be wrong.</a></p>\n</blockquote>\n<p>Interesting thoughts on code review. I don&rsquo;t agree about rollbacks (roll forward always) but do with a lot of the rest. It seems like everyone and the proverbial dog is making a review bot. My hope is that we get a few that are clearly the best, model/provider agnostic, mostly without needing a lot of new domain knowledge docs, and we can adopt one, rather than build one more.</p>\n",
