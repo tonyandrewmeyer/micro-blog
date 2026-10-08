@@ -7,6 +7,14 @@
 	"items": [
 		
 			{
+				"id": "http://tonyandrewmeyer.micro.blog/2026/10/09/a-very-pretty-story-showing.html",
+				
+				"content_html": "<p>A <a href=\"https://sheets.works/data-viz/holding-up-the-internet\">very pretty story showing the sad state of vastly deployed but minimally supported software</a>.</p>\n",
+				"content_text": "A [very pretty story showing the sad state of vastly deployed but minimally supported software](https://sheets.works/data-viz/holding-up-the-internet).\n",
+				"date_published": "2026-10-09T10:57:33+13:00",
+				"url": "https://tonyandrewmeyer.blog/2026/10/09/a-very-pretty-story-showing.html"
+			},
+			{
 				"id": "http://tonyandrewmeyer.micro.blog/2026/07/25/there-are-serious-questions-about.html",
 				
 				"content_html": "<blockquote>\n<p><a href=\"https://lucumr.pocoo.org/2026/7/24/codeberg-divides/\">There are serious questions about copyright, labor, energy use, slop, and maintainers drowning in generated contributions. But these tools are also becoming part of how software is made. The Open Source world needs to figure out how to engage with that future, not just divide into camps.</a></p>\n</blockquote>\n<p>The open source world has never been great at this, unfortunately.</p>\n",
