@@ -7,6 +7,14 @@
 	"items": [
 		
 			{
+				"id": "http://tonyandrewmeyer.micro.blog/2026/10/26/when-output-was-expensive-we.html",
+				
+				"content_html": "<blockquote>\n<p>When output was expensive, we used the cost of it to sidestep a lot of poorly judged ideas by saying they were too much work – less drama and less work than explaining why the ideas were bad. When output gets cheap, one, we can’t hide behind the cost anymore, and two, you discover that increased output is not a pure positive. The person who would go on some kind of crusade for their pet project had human limitations. Now they have a machine and are DDOSing their colleagues.</p>\n</blockquote>\n<p>Insightful <a href=\"https://cate.blog/2026/10/20/judgement-output/\">thoughts from Cate</a>. It&rsquo;s not just that it&rsquo;s easy to produce a lot of code, and that agents tend to overwrite, it&rsquo;s that we lost a filter (one we maybe shouldn&rsquo;t have been relying on).</p>\n",
+				"content_text": "> When output was expensive, we used the cost of it to sidestep a lot of poorly judged ideas by saying they were too much work – less drama and less work than explaining why the ideas were bad. When output gets cheap, one, we can’t hide behind the cost anymore, and two, you discover that increased output is not a pure positive. The person who would go on some kind of crusade for their pet project had human limitations. Now they have a machine and are DDOSing their colleagues.\n\nInsightful [thoughts from Cate](https://cate.blog/2026/10/20/judgement-output/). It's not just that it's easy to produce a lot of code, and that agents tend to overwrite, it's that we lost a filter (one we maybe shouldn't have been relying on).\n",
+				"date_published": "2026-10-26T04:58:27+13:00",
+				"url": "https://tonyandrewmeyer.blog/2026/10/26/when-output-was-expensive-we.html"
+			},
+			{
 				"id": "http://tonyandrewmeyer.micro.blog/2026/10/09/a-very-pretty-story-showing.html",
 				
 				"content_html": "<p>A <a href=\"https://sheets.works/data-viz/holding-up-the-internet\">very pretty story showing the sad state of vastly deployed but minimally supported software</a>.</p>\n",
@@ -1761,8 +1769,8 @@
 			{
 				"id": "http://tonyandrewmeyer.micro.blog/2024/10/05/i-keep-seeing.html",
 				
-				"content_html": "<p>I keep seeing <a href=\"https://explore.tidelift.com/2024-survey\">this image</a> alongside people saying that maintainer numbers in Europe are growing. But the numbers are: 113-&gt;119-&gt;165 for Europe, and 77-&gt;34-&gt;28 for Asia, with a 22 person increase overall. So the more interesting question is where everyone in Asia is going, at least until it&rsquo;s clear if 2024 is an outlier for Europe.</p>\n<p>(North America is 113-&gt;98-&gt;131).</p>\n<img src=\"https://cdn.uploads.micro.blog/432/2024/image.png\" width=\"600\" height=\"460\" alt=\"\">\n",
-				"content_text": "I keep seeing [this image](https://explore.tidelift.com/2024-survey) alongside people saying that maintainer numbers in Europe are growing. But the numbers are: 113->119->165 for Europe, and 77->34->28 for Asia, with a 22 person increase overall. So the more interesting question is where everyone in Asia is going, at least until it's clear if 2024 is an outlier for Europe.\n\n(North America is 113->98->131).\n\n<img src=\"https://cdn.uploads.micro.blog/432/2024/image.png\" width=\"600\" height=\"460\" alt=\"\">\n",
+				"content_html": "<p>I keep seeing <a href=\"https://explore.tidelift.com/2024-survey\">this image</a> alongside people saying that maintainer numbers in Europe are growing. But the numbers are: 113-&gt;119-&gt;165 for Europe, and 77-&gt;34-&gt;28 for Asia, with a 22 person increase overall. So the more interesting question is where everyone in Asia is going, at least until it&rsquo;s clear if 2024 is an outlier for Europe.</p>\n<p>(North America is 113-&gt;98-&gt;131).</p>\n<img src=\"uploads/2024/image.png\" width=\"600\" height=\"460\" alt=\"\">\n",
+				"content_text": "I keep seeing [this image](https://explore.tidelift.com/2024-survey) alongside people saying that maintainer numbers in Europe are growing. But the numbers are: 113->119->165 for Europe, and 77->34->28 for Asia, with a 22 person increase overall. So the more interesting question is where everyone in Asia is going, at least until it's clear if 2024 is an outlier for Europe.\n\n(North America is 113->98->131).\n\n<img src=\"uploads/2024/image.png\" width=\"600\" height=\"460\" alt=\"\">\n",
 				"date_published": "2024-10-05T11:36:28+13:00",
 				"url": "https://tonyandrewmeyer.blog/2024/10/05/i-keep-seeing.html"
 			},
@@ -3337,8 +3345,8 @@
 			{
 				"id": "http://tonyandrewmeyer.micro.blog/2023/05/19/work-chronicles.html",
 				
-				"content_html": "<p><a href=\"https://open.substack.com/pub/workchronicles/p/comic-cherry-picking\">Work Chronicles</a></p>\n<img src=\"https://cdn.uploads.micro.blog/432/2023/7b273c9eec.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
-				"content_text": "[Work Chronicles](https://open.substack.com/pub/workchronicles/p/comic-cherry-picking)\n\n<img src=\"https://cdn.uploads.micro.blog/432/2023/7b273c9eec.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
+				"content_html": "<p><a href=\"https://open.substack.com/pub/workchronicles/p/comic-cherry-picking\">Work Chronicles</a></p>\n<img src=\"uploads/2023/7b273c9eec.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
+				"content_text": "[Work Chronicles](https://open.substack.com/pub/workchronicles/p/comic-cherry-picking)\n\n<img src=\"uploads/2023/7b273c9eec.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
 				"date_published": "2023-05-19T14:25:23+13:00",
 				"url": "https://tonyandrewmeyer.blog/2023/05/19/work-chronicles.html"
 			},
